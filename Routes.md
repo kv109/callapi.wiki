@@ -1,11 +1,11 @@
 ##### Available HTTP methods
 ```ruby
 Callapi::Routes.draw do
-  get 'results'     #=> #get_results_call
-  post 'results'    #=> #post_results_call
-  put 'results'     #=> #put_results_call
-  patch 'results'   #=> #patch_results_call
-  delete 'results'  #=> #delete_results_call
+  get :results     #=> #get_results_call
+  post :results    #=> #post_results_call
+  put :results     #=> #put_results_call
+  patch :results   #=> #patch_results_call
+  delete :results  #=> #delete_results_call
 end
 ```
 
