@@ -1,6 +1,4 @@
-### Routes
-
-##### HTTP methods
+##### Available HTTP methods
 ```ruby
 Callapi::Routes.draw do
   get 'results'     #=> #get_results_call
