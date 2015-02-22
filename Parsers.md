@@ -13,7 +13,7 @@ __`Callapi::Call::Parser::Json`__ converts JSON to `Hash`. If the API response f
 { "id": 2, "title": "Pick-up posters from post-office" }
 ```
 
-then `#data` method will return `Hash` (or `Array` of `Hash`es):
+then `#data` method will return `Hash` (or Array of Hashes):
 ```ruby
 get_notes_by_id_call(id: 12).data['id']  #=> 2
 ```
