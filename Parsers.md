@@ -49,8 +49,9 @@ end
 
 Parser can be also set for each call instance separately:
 ```ruby
-get_notes_call.with_response_parser(Callapi::Call::Parser::Json::AsObject).data    #=> [#<DeepStruct id=1, title="Jogging in park">]
-get_notes_call.with_response_parser(Callapi::Call::Parser::Plain).data             #=> "[{\n  \"id\": 1, \"title\": \"Jogging in park\"\n}]"
+call = get_notes_call
+call.with_response_parser(Callapi::Call::Parser::Json::AsObject).data.id #=> 1
+call.with_response_parser(Callapi::Call::Parser::Plain).data             #=> "[{\n  \"id\": 1, \"title\": \"Jogging in park\"\n}]"
 
 call = get_notes_call
 call.with_response_parser(Callapi::Call::Parser::Json::AsObject).data  #=> [#<DeepStruct id=1, title="Jogging in park">]
