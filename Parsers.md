@@ -62,5 +62,5 @@ call.
 call.reload # DO NOT FORGET TO CLEAR CACHE!
 
 call.
-with_response_parser(Callapi::Call::Parser::Plain).data #=> "[{\n  \"id\": 1, \"title\": \"Jogging in park\"\n}]"
+  with_response_parser(Callapi::Call::Parser::Plain).data #=> "[{\n  \"id\": 1, \"title\": \"Jogging in park\"\n}]"
 ```
