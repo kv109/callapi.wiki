@@ -19,6 +19,10 @@ Callapi::Routes.draw do
 end
 ```
 
+Calling API without required params will raise exception:
+```ruby
+put_users_by_id_posts_by_post_id_call.data   #=> Callapi::MissingParamError: could not found: :id, :post_id for "/users/:id/posts/:post_id"
+```
 <br>
 ##### Namespaces
 ```ruby
