@@ -43,3 +43,5 @@ Callapi::Routes.draw do
   get 'users', parser: Callapi::Call::Parser::Json
 end
 ```
+
+(See more about [parsers](https://github.com/kv109/Callapi/wiki/Parsers))
