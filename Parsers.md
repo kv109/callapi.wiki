@@ -45,8 +45,8 @@ end
 Default parser for specific calls can be set in routes:
 ```ruby
 Callapi::Routes.draw do
-  get 'users', parser: Callapi::Call::Parser::Json::AsObject
-  get 'version', parser: Callapi::Call::Parser::Plain
+  get :users, parser: Callapi::Call::Parser::Json::AsObject
+  get :version, parser: Callapi::Call::Parser::Plain
 end
 ```
 
@@ -57,7 +57,10 @@ get_notes_call.
 
 get_notes_call.
   with_response_parser(Callapi::Call::Parser::Plain).data #=> "[{\n  \"id\": 1, \"title\": \"Jogging in park\"\n}]"
+```
 
+Or set and changed for the same instance as many time as you want:
+```ruby
 call = get_notes_call
 call.
   with_response_parser(Callapi::Call::Parser::Json::AsObject).data  #=> [#<DeepStruct id=1, title="Jogging in park">]
