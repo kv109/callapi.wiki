@@ -1,4 +1,4 @@
-##### Available parsers
+### Available parsers
 Callapi provides following parsers:
 - `Callapi::Call::Parser::Json`
 - `Callapi::Call::Parser::Json::AsObject`
@@ -31,7 +31,7 @@ get_notes_by_id_call(id: 12).data  #=> '{ "id": 2, "title": "Pick-up posters fro
 ```
 
 <br>
-##### Setting parsers
+### Setting parsers
 Default parser for all calls can be set in configuration:
 ```ruby
 Callapi::Config.configure do |config|
