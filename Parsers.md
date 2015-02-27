@@ -20,13 +20,15 @@ get_notes_by_id_call(id: 12).data['id']  #=> 2
 ```
 
 <br>
-__`Callapi::Call::Parser::Json::AsObject`__ converts JSON to an object called `DeepStruct` (very similar to [`OpenStruct`](http://www.ruby-doc.org/stdlib-2.0/libdoc/ostruct/rdoc/OpenStruct.html)):
+##### Callapi::Call::Parser::Json::AsObject
+`Callapi::Call::Parser::Json::AsObject` converts JSON to an object called `DeepStruct` (very similar to [`OpenStruct`](http://www.ruby-doc.org/stdlib-2.0/libdoc/ostruct/rdoc/OpenStruct.html)):
 ```ruby
 get_notes_by_id_call(id: 12).data.title  #=> "Pick-up posters from post-office"
 ```
 
 <br>
-__`Callapi::Call::Parser::Plain`__ does not parse at all:
+##### Callapi::Call::Parser::Plain
+`Callapi::Call::Parser::Plain` does not parse at all:
 ```ruby
 get_notes_by_id_call(id: 12).data  #=> '{ "id": 2, "title": "Pick-up posters from post-office" }'
 ```
