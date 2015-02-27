@@ -7,7 +7,7 @@ Callapi provides following parsers:
 Default is `Callapi::Call::Parser::Json`. 
 
 <br>
-###### Callapi::Call::Parser::Json
+##### Callapi::Call::Parser::Json
 `Callapi::Call::Parser::Json` converts JSON to `Hash`. If the API response for `/notes/12` is 
 
 ```javascript
