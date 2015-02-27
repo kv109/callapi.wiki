@@ -1,4 +1,4 @@
-## Basic usage
+### Basic usage
 
 ```ruby
 Callapi::Config.configure { |config|  config.api_host = 'http://your.api.org/v2' }
